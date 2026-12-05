@@ -1,4 +1,4 @@
-'DISPLAY Welcome to the CS111 Quiz Game'
+'DISPLAY Wlcome to the CS111 Quiz Game'
 
 
 'INPUT Student Name'
