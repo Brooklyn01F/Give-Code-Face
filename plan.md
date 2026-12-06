@@ -1,5 +1,3 @@
-Platform Used: Lovable
-
 DISPLAY Wlcome to the CS111 Quiz Game
 
 INPUT Student Name
