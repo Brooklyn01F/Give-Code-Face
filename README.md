@@ -8,17 +8,17 @@ https://hardware-brain-sprint.lovable.app
 
 Test Table 
 
-TEST	            INPUT                     	PYTHON OTPUT	                          APP OUTPUT
+TEST	            |INPUT|                    	|PYTHON OTPUT|	                          |APP OUTPUT|
 
-Blank Spaces	 Name and ID	    Cannot proceed till you input something	       Cannot proceed till you input something
+Blank Spaces	 |Name and ID|	   |Cannot proceed till you input something|	      |Cannot proceed till you input something|
 
-Normal test  	 Question answers     Can make leave a blank answer 	             Cannot proceed without answering
+Normal test  	 |Question answers|    |Can make leave a blank answer| 	             |Cannot proceed without answering|
 
-Acronym	       Q3. SSD acronym  	allows both acronyms and full answers    	  Multiple choice answers to chose from
+Acronym	       |Q3. SSD acronym|  	|allows both acronyms and full answers|    	  |Multiple choice answers to chose from|
 
-Case sensitivity	Q5.Enter ram instead of RAM  	Correct answer(not case sensitive) 	You have to choose instead of writing it
+Case sensitivity	|Q5. Enter ram instead of RAM|  	|Correct answer(not case sensitive)| 	|You have to choose instead of writing it|
 
-Bad input test  	Q4. Word instead of number	It only allows numbers to be entered	   Display numbers to choose from
+Bad input test  	|Q4. Word instead of number|	|It only allows numbers to be entered|	   |Display numbers to choose from|
 
 
 Reflection
