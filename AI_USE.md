@@ -1,3 +1,5 @@
+Platform Used: Lovable
+
 Prompt: Build my CS111 Hardware Quiz Game
 
 Create a modern, attractive and mobile-friendly website for my CS111 Hardware Quiz Game.
