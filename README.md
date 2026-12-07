@@ -1,10 +1,26 @@
-Brooklyn Francis Chani, Cohort D, 
+Brooklyn Francis Chani Cohort D, 
 
 # Give-Code-Face
 Quiz Game, Asks five questions on a CS 111 topic, one after another, gives feedback 
 on each answer, and prints the final score with a message based on it. 
 
-https://hardware-brain-sprint.lovable.app
+How to run the program
+
+Download the project from GitHub.
+
+Open the project folder in vscode or other IDE.
+
+Open the main.py file.
+
+Run the program.
+
+Enter your name and student ID.
+
+Answer all five questions.
+
+View your final score, percentage and performance feedback
+
+Web Link: https://hardware-brain-sprint.lovable.app
 
 Test Table 
 
@@ -29,7 +45,7 @@ Reflection
 
 3. AI added the visuals, buttons, and  friendly user interface this was all good as l needed to make it appealing to students
 
-4. CS students can use the app to practise for their end of semester exam but before that l will need to make the questions a bit challenging for the students.
+4. CS students can use the app to practise for their end of semester exam but before that l would improve input validation and add more topics.
 
 
 
