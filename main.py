@@ -1,4 +1,4 @@
-print("      WELCOME TO CS111 QUIZ GAME")
+print("WELCOME TO CS111 QUIZ GAME")
 
 #Student Information
 
@@ -56,7 +56,7 @@ else:
 
 question_3 = input(
     "\n3. HDD is along-term storage device."
-    "What is another type of a long-termstorage device"
+    "What is another type of a long-term storage device"
 ).strip().lower()
 
 if question_3 == "ssd" or question_3 == "solid state drive":
@@ -118,7 +118,7 @@ if score == 5:
 elif score >= 3 and score <=4:
     print("Excellent work! Keep it up! 🎉")
 else:
-    print("Keep on practicing ad come for office ours!!!")
+    print("Keep on practicing ad come for office hours!!!")
 
 if score >=3 and percentage >= 60:
     print("Congratulations! You have passed the test. 🎉")
